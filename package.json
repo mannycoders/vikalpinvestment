@@ -1,0 +1,42 @@
+{
+  "name": "vikalp-investment",
+  "version": "1.0.0",
+  "description": "Professional investment services website built with MVC architecture and SEO optimization",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o --cors",
+    "dev": "npx live-server --port=8000 --open=/ --cors",
+    "build": "echo 'No build process required for static site'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "investment",
+    "financial-services",
+    "portfolio-management",
+    "mvc",
+    "seo",
+    "responsive",
+    "bootstrap"
+  ],
+  "author": "Vikalp Investment Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vikalpinvestment/website.git"
+  },
+  "homepage": "https://vikalpinvestment.com",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <script>
+    // Always begin a fresh page load at the top instead of restoring the prior scroll position.
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    window.addEventListener('load', () => window.scrollTo(0, 0));
+  </script>
+  <title>Vikalp Investment - Your Trusted Investment Partner</title>
+  <meta name="description"
+    content="Professional investment services with expert guidance. Maximize your returns with Vikalp Investment. Portfolio management, investment advisory, and wealth planning services.">
+  <meta name="keywords"
+    content="investment, broker, financial services, portfolio management, wealth management, investment advice, financial planning, Vikalp Investment">
+  <meta name="author" content="Vikalp Investment">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vikalpinvestment.com/view/">
+  <meta property="og:title" content="Vikalp Investment - Your Trusted Investment Partner">
+  <meta property="og:description"
+    content="Professional investment services with expert guidance. Maximize your returns with Vikalp Investment.">
+  <meta property="og:image" content="https://vikalpinvestment.com/model/assets/img/logo.png">
+  <meta property="og:site_name" content="Vikalp Investment">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://vikalpinvestment.com/view/">
+  <meta name="twitter:title" content="Vikalp Investment - Your Trusted Investment Partner">
+  <meta name="twitter:description"
+    content="Professional investment services with expert guidance. Maximize your returns with Vikalp Investment.">
+  <meta name="twitter:image" content="https://vikalpinvestment.com/model/assets/img/logo.png">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://vikalpinvestment.com/view/">
+
+  <!-- Favicons -->
+  <link href="../model/assets/img/favicon.png" rel="icon">
+  <link href="../model/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- DNS Prefetch and Preconnect -->
+  <link rel="dns-prefetch" href="//fonts.googleapis.com">
+  <link rel="dns-prefetch" href="//fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Preload Critical Fonts -->
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&display=swap"
+    as="style" onload="this.onload=null;this.rel='stylesheet'">
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'">
+
+  <!-- Fallback for fonts -->
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet">
+  </noscript>
+
+  <!-- Preload Critical CSS -->
+  <link rel="preload" href="../model/assets/vendor/bootstrap/css/bootstrap.min.css" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="../model/assets/css/main.css?v=contact-cards-1" as="style" onload="this.onload=null;this.rel='stylesheet'">
+
+  <!-- Critical CSS - Inline for above-the-fold content -->
+  <style>
+    /* Critical CSS for immediate rendering */
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .header {
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* Compact Header & Navbar Adjustments */
+    .header .branding {
+      min-height: 70px; /* Reduced height */
+      padding: 8px 0;   /* Reduced vertical padding */
+    }
+
+    .header .logo img {
+      height: 55px;   /* Slightly smaller logo */
+      width: auto;
+      display: block;
+    }
+
+    .navmenu ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 5px; /* Reduce space between items */
+    }
+
+    .navmenu a {
+      color: #333;
+      text-decoration: none;
+      padding: 10px 12px; /* Reduce navbar link padding */
+      font-size: 0.95rem; /* Slightly smaller font size */
+    }
+
+    .sitename {
+      font-size: 1.25rem; /* Adjust site title for better balance */
+      margin-left: 8px;
+    }
+
+    @media (max-width: 992px) {
+      .navmenu a {
+        padding: 10px 14px;
+      }
+      .sitename {
+        font-size: 1.15rem;
+      }
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 100px 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+    /* Performance optimizations */
+    * {
+      box-sizing: border-box;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .lazy {
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .lazy.loaded {
+      opacity: 1;
+    }
+  </style>
+
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link href="../model/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" media="print"
+    onload="this.media='all'">
+  <link href="../model/assets/vendor/aos/aos.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="../model/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" media="print"
+    onload="this.media='all'">
+  <link href="../model/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" media="print"
+    onload="this.media='all'">
+
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link href="../model/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../model/assets/css/main.css?v=contact-cards-1" rel="stylesheet">
+    <link href="../model/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="../model/assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="../model/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="../model/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  </noscript>
+
+  <!-- =======================================================
+  * Template Name: Mamba
+  * Template URL: https://bootstrapmade.com/mamba-one-page-bootstrap-template-free/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header sticky-top">
+
+    <div class="branding d-flex align-items-cente">
+
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <img src="../model/assets/img/logo.png" alt="Vikalp Investment Logo" onerror="showLogoFallback(this);"
+            loading="eager" width="67" height="67">
+          <h1 class="sitename">Vikalp Investment</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#media">In the News</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <div id="hero-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+
+        <div class="carousel-item active">
+          <img src="../model/assets/img/hero-carousel/hero-carousel-1.jpg" alt="Personalized Investment Strategies"
+            loading="eager" width="1920" height="1080">
+          <div class="carousel-container">
+            <h2>Personalized Strategies. <br>Proven Growth.</h2>
+            <p>Get a custom-built portfolio across Mutual Funds, SIPs, and Direct Equity — designed to grow with your
+              goals.</p>
+            <a href="#contact" class="btn-get-started">Build My Portfolio →</a>
+          </div>
+        </div><!-- End Carousel Item -->
+
+        <div class="carousel-item">
+          <img src="../model/assets/img/hero-carousel/hero-carousel-2.jpg" alt="Transparent Investment Advisory"
+            loading="lazy" width="1920" height="1080">
+          <div class="carousel-container">
+            <h2>Transparent Advisory. <br>No Hidden Motives.</h2>
+            <p>Independent investment consulting with zero commission bias — only genuine guidance on Mutual Funds,
+              Bonds, and Tax-efficient Plans.</p>
+            <a href="#contact" class="btn-get-started">Get a Free Portfolio Review →</a>
+          </div>
+        </div><!-- End Carousel Item -->
+
+        <div class="carousel-item">
+          <img src="../model/assets/img/hero-carousel/hero-carousel-3.jpg" alt="Wealth Growth and Risk Management"
+            loading="lazy" width="1920" height="1080">
+          <div class="carousel-container">
+            <h2>Grow Wealth. <br>Reduce Risk. <br>Stay Ahead.</h2>
+            <p>Balanced portfolio strategies across Equity, Debt, Gold, and Index ETFs — built to outperform, even in
+              volatile markets.</p>
+            <a href="#contact" class="btn-get-started">Start My Growth Plan →</a>
+          </div>
+        </div><!-- End Carousel Item -->
+
+        <a class="carousel-control-prev" href="#hero-carousel" role="button" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bi bi-chevron-left" aria-hidden="true"></span>
+        </a>
+
+        <a class="carousel-control-next" href="#hero-carousel" role="button" data-bs-slide="next">
+          <span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>
+        </a>
+
+        <ol class="carousel-indicators"></ol>
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Us</h2>
+        <p>Comprehensive Financial Protection and Wealth Solutions Designed for Every Stage of Life</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <!-- Left Column -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <h3>Your Trusted Partner in Investment & Insurance Advisory</h3>
+            <img src="../model/assets/img/about.jpg" class="img-fluid rounded-4 mb-4" alt="About Vikalp Investment"
+              loading="lazy" width="600" height="400">
+            <p>
+              At <strong>Vikalp Investment</strong>, we believe in building financial confidence through well-structured
+              investment and insurance solutions.
+              With a client-first approach, we offer a complete suite of financial products that safeguard your present
+              and secure your future.
+            </p>
+            <p>
+              From providing comprehensive <strong>General and Life Insurance</strong> coverage to creating personalized
+              <strong>Mutual Fund portfolios</strong>,
+              our mission is to deliver transparency, long-term value, and peace of mind for individuals, families, and
+              organizations.
+            </p>
+          </div>
+
+          <!-- Right Column -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-5">
+              <p class="fst-italic">
+                We don’t just sell policies or plans — we create complete financial ecosystems that protect and grow
+                your wealth responsibly.
+              </p>
+              <ul>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong>General Insurance:</strong> Mediclaim
+                    (Personal/Group), Group Personal Accident (GPA), Public Liability, and Fire & Burglary coverage for
+                    total protection.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong>Life Insurance:</strong> Child Plans,
+                    Retirement Plans, Term Insurance, and Key Person/Director Coverage for business continuity and
+                    family security.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span><strong>Mutual Funds:</strong> Systematic Investment
+                    Plans (SIP), Lumpsum Investments, Goal-Based and Retirement Planning to help you build long-term
+                    wealth with discipline.</span></li>
+              </ul>
+              <p>
+                Backed by years of expertise and partnerships with leading financial institutions, we aim to simplify
+                investing and insurance for everyone —
+                combining technology, research, and personalized human guidance.
+              </p>
+
+              <div class="position-relative mt-4">
+                <img src="../model/assets/img/about-2.jpg" class="img-fluid rounded-4 mb-4" alt="Investment Strategy"
+                  loading="lazy" width="600" height="400">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mission and Vision Section -->
+        <div class="row mt-5" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-6">
+            <div class="mission bg-light p-4 rounded-4 shadow-sm">
+              <h4 class="fw-bold text-primary mb-3">Our Mission</h4>
+              <p>
+                To empower individuals and businesses with transparent, research-driven financial guidance that secures
+                their future
+                and builds sustainable wealth through disciplined investment and protection planning.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6 mt-4 mt-lg-0">
+            <div class="vision bg-light p-4 rounded-4 shadow-sm">
+              <h4 class="fw-bold text-primary mb-3">Our Vision</h4>
+              <p>
+                To become one of India’s most trusted and respected financial advisory firms — delivering peace of mind,
+                financial freedom,
+                and prosperity to every client we serve.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- End Mission and Vision Section -->
+
+      </div>
+    </section><!-- /About Section -->
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us section bg-light py-5">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Why Choose Us</h2>
+        <p>Trusted Expertise. Transparent Advisory. Tailored Financial Solutions.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <img src="../model/assets/img/why-choose-us.jpg" class="img-fluid rounded-4 mb-4 shadow-sm"
+              alt="Why Choose Vikalp Investment" loading="lazy" width="600" height="400">
+          </div>
+
+          <div class="col-lg-6 d-flex align-items-center" data-aos="fade-up" data-aos-delay="250">
+            <div class="content ps-0 ps-lg-4">
+              <p class="fst-italic mb-4">
+                Choosing the right financial advisor can make all the difference between uncertain outcomes and lasting
+                financial confidence.
+              </p>
+
+              <ul class="list-unstyled">
+                <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i>
+                  <strong>End-to-End Financial Guidance:</strong> From Insurance to Investments, we provide a single
+                  trusted point for all your financial needs.
+                </li>
+
+                <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i>
+                  <strong>Personalized & Goal-Based Planning:</strong> Every client’s plan is built around unique life
+                  goals — whether it’s protection, education, retirement, or legacy creation.
+                </li>
+
+                <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i>
+                  <strong>Transparent & Research-Driven:</strong> We recommend only what’s right for you — not what pays
+                  the highest commission. Every suggestion is data-backed and explained clearly.
+                </li>
+
+                <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i>
+                  <strong>Multi-Product Expertise:</strong> In-depth knowledge across <em>General Insurance, Life
+                    Insurance, and Mutual Funds</em> ensures your portfolio is always balanced and optimized.
+                </li>
+
+                <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i>
+                  <strong>Long-Term Relationship Focus:</strong> We measure success not by short-term returns but by
+                  your financial stability and peace of mind over years.
+                </li>
+              </ul>
+
+              <div class="text-center text-lg-start mt-4">
+                <a href="#contact" class="btn btn-primary px-4 py-2 rounded-pill shadow-sm">Book Free Consultation →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Why Choose Us Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title text-center" data-aos="fade-up">
+        <h2>Our Services</h2>
+        <p>Comprehensive Financial & Insurance Solutions for a Secure and Prosperous Future</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <!-- General Insurance -->
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div
+              class="service-item text-center p-4 shadow-sm border rounded-4 w-100 d-flex flex-column align-items-center">
+              <div class="icon mb-3">
+                <i class="bi bi-shield-check fs-1 text-primary"></i>
+              </div>
+              <h3 class="mb-3">General Insurance</h3>
+              <p class="mb-3">Protect your health, business, and assets with complete coverage plans.</p>
+              <ul class="list-unstyled text-start d-inline-block">
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Mediclaim (Personal/Group)</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Group Personal Accident (GPA)</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Public Liability Insurance</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Fire & Burglary Insurance</li>
+              </ul>
+            </div>
+          </div><!-- End General Insurance -->
+
+          <!-- Life Insurance -->
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+            <div
+              class="service-item text-center p-4 shadow-sm border rounded-4 w-100 d-flex flex-column align-items-center">
+              <div class="icon mb-3">
+                <i class="bi bi-heart-pulse fs-1 text-danger"></i>
+              </div>
+              <h3 class="mb-3">Life Insurance</h3>
+              <p class="mb-3">Plan your life, protect your family, and build a secure future through tailored policies.
+              </p>
+              <ul class="list-unstyled text-start d-inline-block">
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Child Education Plans</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Retirement Plans</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Term Insurance</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Director / Partner Key Person Cover</li>
+              </ul>
+            </div>
+          </div><!-- End Life Insurance -->
+
+          <!-- Mutual Funds -->
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div
+              class="service-item text-center p-4 shadow-sm border rounded-4 w-100 d-flex flex-column align-items-center">
+              <div class="icon mb-3">
+                <i class="bi bi-graph-up-arrow fs-1 text-success"></i>
+              </div>
+              <h3 class="mb-3">Mutual Funds</h3>
+              <p class="mb-3">Invest smartly with personalized mutual fund strategies for every goal.</p>
+              <ul class="list-unstyled text-start d-inline-block">
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Systematic Investment Plans (SIP)</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Lumpsum Investments</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Goal-Based Planning</li>
+                <li><i class="bi bi-check-circle text-primary me-2"></i> Retirement Wealth Creation</li>
+              </ul>
+            </div>
+          </div><!-- End Mutual Funds -->
+
+        </div>
+      </div>
+
+
+    </section><!-- /Services Section -->
+
+    <!-- Media Mentions Section -->
+    <section id="media" class="media section py-5 bg-light">
+
+      <!-- Section Title -->
+      <div class="container section-title text-center" data-aos="fade-up">
+        <h2>In the News</h2>
+        <p>Our Expertise and Achievements Recognized by Leading Publications</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div id="newsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000"
+          data-bs-pause="hover">
+          <!-- Single Indicators Block -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+              aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          </div>
+
+          <div class="carousel-inner">
+            <!-- Carousel Item 1 -->
+            <div class="carousel-item active">
+              <div class="d-flex flex-wrap justify-content-center gap-4 align-items-start">
+                <figure class="media-item rounded-4 shadow-sm overflow-hidden text-center">
+                  <a href="../model/assets/img/news-1.jpg" class="glightbox" data-gallery="media-gallery">
+                    <img src="../model/assets/img/news-1.jpg" class="img-fluid" alt="News Coverage 1" loading="lazy">
+                  </a>
+                  <figcaption class="news-caption">The Researchers — Feb 2025</figcaption>
+                </figure>
+                <figure class="media-item rounded-4 shadow-sm overflow-hidden text-center">
+                  <a href="../model/assets/img/news-2.jpg" class="glightbox" data-gallery="media-gallery">
+                    <img src="../model/assets/img/news-2.jpg" class="img-fluid" alt="News Coverage 2" loading="lazy">
+                  </a>
+                  <figcaption class="news-caption">Ranchi Express — Feb 2025</figcaption>
+                </figure>
+                <figure class="media-item rounded-4 shadow-sm overflow-hidden text-center">
+                  <a href="../model/assets/img/news-3.jpg" class="glightbox" data-gallery="media-gallery">
+                    <img src="../model/assets/img/news-3.jpg" class="img-fluid" alt="News Coverage 3" loading="lazy">
+                  </a>
+                  <figcaption class="news-caption">Rashtriya Sagar — Feb 2025</figcaption>
+                </figure>
+                <figure class="media-item rounded-4 shadow-sm overflow-hidden text-center">
+                  <a href="../model/assets/img/news-4.jpg" class="glightbox" data-gallery="media-gallery">
+                    <img src="../model/assets/img/news-4.jpg" class="img-fluid" alt="News Coverage 4" loading="lazy">
+                  </a>
+                  <figcaption class="news-caption">Ujjwal Duniya — Feb 2025</figcaption>
+                </figure>
+              </div>
+            </div>
+            <!-- Carousel Item 2 -->
+            <div class="carousel-item">
+              <div class="d-flex flex-wrap justify-content-center gap-4 align-items-start">
+                <figure class="media-item rounded-4 shadow-sm overflow-hidden text-center">
+                  <a href="../model/assets/img/news-5.jpg" class="glightbox" data-gallery="media-gallery">
+                    <img src="../model/assets/img/news-5.jpg" class="img-fluid" alt="News Coverage 5" loading="lazy">
+                  </a>
+                  <figcaption class="news-caption">Rashtriya Khabar — Feb 2025</figcaption>
+                </figure>
+                <figure class="media-item rounded-4 shadow-sm overflow-hidden text-center">
+                  <a href="../model/assets/img/news-6.jpg" class="glightbox" data-gallery="media-gallery">
+                    <img src="../model/assets/img/news-6.jpg" class="img-fluid" alt="News Coverage 6" loading="lazy">
+                  </a>
+                  <figcaption class="news-caption">Choice Times — Feb 2025</figcaption>
+                </figure>
+                <figure class="media-item rounded-4 shadow-sm overflow-hidden text-center">
+                  <a href="../model/assets/img/news-7.jpg" class="glightbox" data-gallery="media-gallery">
+                    <img src="../model/assets/img/news-7.jpg" class="img-fluid" alt="News Coverage 7" loading="lazy">
+                  </a>
+                  <figcaption class="news-caption">The Pioneer — Feb 2025</figcaption>
+                </figure>
+                <figure class="media-item rounded-4 shadow-sm overflow-hidden text-center">
+                  <a href="../model/assets/img/news-8.jpg" class="glightbox" data-gallery="media-gallery">
+                    <img src="../model/assets/img/news-8.jpg" class="img-fluid" alt="News Coverage 8" loading="lazy">
+                  </a>
+                  <figcaption class="news-caption">Sandesh Sarita — Feb 2025</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#newsCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#newsCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section><!-- /Media Mentions Section -->
+
+    <!-- Enlarged Image Preview Script for Media and Awards Sections -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const images = document.querySelectorAll('#media img, #awards img');
+        const overlay = document.createElement('div');
+        overlay.id = 'image-overlay';
+        overlay.style.position = 'fixed';
+        overlay.style.top = 0;
+        overlay.style.left = 0;
+        overlay.style.width = '100%';
+        overlay.style.height = '100%';
+        overlay.style.backgroundColor = 'rgba(0,0,0,0.8)';
+        overlay.style.display = 'none';
+        overlay.style.justifyContent = 'center';
+        overlay.style.alignItems = 'center';
+        overlay.style.zIndex = '9999';
+
+        const overlayImage = document.createElement('img');
+        overlayImage.style.maxWidth = '90%';
+        overlayImage.style.maxHeight = '90%';
+        overlayImage.style.borderRadius = '10px';
+        overlay.appendChild(overlayImage);
+
+        document.body.appendChild(overlay);
+
+        images.forEach(img => {
+          img.addEventListener('click', function (e) {
+            e.preventDefault();
+            overlayImage.src = img.src;
+            overlay.style.display = 'flex';
+          });
+        });
+
+        overlay.addEventListener('click', function (e) {
+          if (e.target === overlay) {
+            overlay.style.display = 'none';
+          }
+        });
+      });
+    </script>
+
+    <!-- Awards Section -->
+    <section id="awards" class="awards section bg-light">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Awards &amp; Recognition</h2>
+        <p>A legacy of trusted financial guidance, recognised by leading institutions.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout d-none" data-default-filter="*" data-layout="masonry" data-sort="original-order" aria-hidden="true">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-app">App</li>
+            <li data-filter=".filter-product">Card</li>
+            <li data-filter=".filter-branding">Web</li>
+          </ul><!-- End Awards Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-1.jpg" class="img-fluid"
+                alt="Awards Item 1" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>App 1</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-1.jpg" title="App 1"
+                  data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-2.jpg" class="img-fluid"
+                alt="Awards Item 2" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>Product 1</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-2.jpg" title="Product 1"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-3.jpg" class="img-fluid"
+                alt="Awards Item" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>Branding 1</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-3.jpg" title="Branding 1"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-4.jpg" class="img-fluid"
+                alt="Awards Item" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>App 2</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-4.jpg" title="App 2"
+                  data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-5.jpg" class="img-fluid"
+                alt="Awards Item" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>Product 2</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-5.jpg" title="Product 2"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-6.jpg" class="img-fluid"
+                alt="Awards Item" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>Branding 2</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-6.jpg" title="Branding 2"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-7.jpg" class="img-fluid"
+                alt="Awards Item" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>App 3</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-7.jpg" title="App 3"
+                  data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-8.jpg" class="img-fluid"
+                alt="Awards Item" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>Product 3</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-8.jpg" title="Product 3"
+                  data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="../model/assets/img/masonry-portfolio/masonry-portfolio-9.jpg" class="img-fluid"
+                alt="Awards Item" loading="lazy" width="400" height="300">
+              <div class="portfolio-info">
+                <h4>Branding 3</h4>
+                <p>Lorem ipsum, dolor sit</p>
+                <a href="../model/assets/img/masonry-portfolio/masonry-portfolio-9.jpg" title="Branding 2"
+                  data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i
+                    class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="More Details" class="details-link"><i
+                    class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Awards Item -->
+
+          </div><!-- End Awards Container -->
+
+        </div>
+
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div id="awardsCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="hover">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#awardsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Awards slide 1"></button>
+            <button type="button" data-bs-target="#awardsCarousel" data-bs-slide-to="1" aria-label="Awards slide 2"></button>
+            <button type="button" data-bs-target="#awardsCarousel" data-bs-slide-to="2" aria-label="Awards slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active"><div class="d-flex flex-wrap justify-content-center gap-4 align-items-start">
+              <figure class="award-item"><a href="../model/assets/img/awards/award-1.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-1.jpeg" alt="Aditya Birla Capital Gold Club award for FY 2024–25" loading="lazy"></a><figcaption>Gold Club — FY 2024–25</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-2.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-2.jpeg" alt="Privilege Club Gold Member recognition for FY 2012–13" loading="lazy"></a><figcaption>Privilege Club Gold Member — FY 2012–13</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-3.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-3.jpeg" alt="Chartered Financial Goal Planner certification" loading="lazy"></a><figcaption>Chartered Financial Goal Planner Certification</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-4.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-4.jpeg" alt="UTI Mutual Fund Star Club Convention award for 2010–11" loading="lazy"></a><figcaption>UTI Star Club Convention — 2010–11</figcaption></figure>
+            </div></div>
+            <div class="carousel-item"><div class="d-flex flex-wrap justify-content-center gap-4 align-items-start">
+              <figure class="award-item"><a href="../model/assets/img/awards/award-5.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-5.jpeg" alt="Achievement recognition trophy" loading="lazy"></a><figcaption>Achievement Recognition Award</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-6.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-6.jpeg" alt="Reliance Mutual Fund PARP Championship Club award for 2017–18" loading="lazy"></a><figcaption>PARP Championship Club — 2017–18</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-7.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-7.jpeg" alt="Udaan award for outstanding contribution in 2019" loading="lazy"></a><figcaption>Udaan Outstanding Contribution Award — 2019</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-8.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-8.jpeg" alt="Aditya Birla Capital Gold Club Resilient Strivers award for FY 2023–24" loading="lazy"></a><figcaption>Gold Club Resilient Strivers — FY 2023–24</figcaption></figure>
+            </div></div>
+            <div class="carousel-item"><div class="d-flex flex-wrap justify-content-center gap-4 align-items-start">
+              <figure class="award-item"><a href="../model/assets/img/awards/award-9.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-9.jpeg" alt="ICICI Prudential Chairman's Circle recognition for 2013–14" loading="lazy"></a><figcaption>ICICI Prudential Chairman’s Circle — 2013–14</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-10.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-10.jpeg" alt="Privilege Club Gold Member award for financial year 2017–18" loading="lazy"></a><figcaption>Privilege Club Gold Member — FY 2017–18</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-11.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-11.jpeg" alt="Reliance Mutual Fund Star Achievers Club certificate for FY 2017–18" loading="lazy"></a><figcaption>Star Achievers Club — FY 2017–18</figcaption></figure>
+              <figure class="award-item"><a href="../model/assets/img/awards/award-12.jpeg" class="glightbox" data-gallery="awards-gallery"><img src="../model/assets/img/awards/award-12.jpeg" alt="Udaan and PARP Champion SIP awards for FY 2017–18" loading="lazy"></a><figcaption>Udaan &amp; PARP Champion SIP — FY 2017–18</figcaption></figure>
+            </div></div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#awardsCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous awards</span></button>
+          <button class="carousel-control-next" type="button" data-bs-target="#awardsCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next awards</span></button>
+        </div>
+      </div>
+    </section><!-- /Awards Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Team</h2>
+        <p>Expertise that drives decisions. Integrity that builds relationships.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5 justify-content-center">
+
+          <div class="col-xl-4 col-md-6 d-flex" data-aos="zoom-in" data-aos-delay="200">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="../model/assets/img/team/jitendra-kumar-sinha.jpeg" class="img-fluid" alt="Jitendra Kumar Sinha" loading="lazy"
+                  width="720" height="720">
+              </div>
+              <div class="member-info">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+                <h4>Jitendra Kumar Sinha</h4>
+                <span>Investment Professional</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-xl-4 col-md-6 d-flex" data-aos="zoom-in" data-aos-delay="400">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="../model/assets/img/team/naaz.jpeg" class="img-fluid" alt="Naaz"
+                  loading="lazy" width="720" height="720">
+              </div>
+              <div class="member-info">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+                <h4>Naaz</h4>
+                <span>Investment Professional</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Team Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Great partnerships begin with meaningful conversations. We welcome opportunities to connect, collaborate, and create lasting value.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up"
+              data-aos-delay="200">
+              <i class="bi bi-geo-alt"></i>
+              <h3>Address</h3>
+              <p>333, Cooperative Colony,<br>Bokaro Steel City,<br>Jharkhand - 827001</p>
+            </div>
+          </div><!-- End Info Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up"
+              data-aos-delay="300">
+              <i class="bi bi-telephone"></i>
+              <h3>Call Us</h3>
+              <p><a href="tel:+919431188928">+91 94311 88928</a><br><a href="tel:+919135005485">+91 91350 05485</a></p>
+            </div>
+          </div><!-- End Info Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up"
+              data-aos-delay="400">
+              <i class="bi bi-envelope"></i>
+              <h3>Email Us</h3>
+              <p><a href="mailto:jksinha333@gmail.com">jksinha333@gmail.com</a></p>
+            </div>
+          </div><!-- End Info Item -->
+
+        </div>
+
+        <form id="contact-form" action="#contact" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="400">
+          <div class="d-none" aria-hidden="true">
+            <label>Leave this field blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="row gy-4">
+
+            <div class="col-md-6">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+            </div>
+
+            <div class="col-md-6 ">
+              <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+            </div>
+
+            <div class="col-md-12">
+              <input type="text" class="form-control" name="enquiry" placeholder="Enquiry" required="">
+            </div>
+
+            <div class="col-md-12">
+              <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+            </div>
+
+            <div class="col-md-12 text-center">
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your message has been sent. Thank you!</div>
+
+              <button type="submit">Send Message</button>
+            </div>
+
+          </div>
+        </form><!-- End Contact Form -->
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img src="../model/assets/img/logo.png" alt="Vikalp Investment Logo" onerror="showLogoFallback(this);"
+              loading="lazy" width="40" height="40">
+            <span class="sitename">Vikalp Investment</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>A108 Adam Street</p>
+            <p>New York, NY 535022</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+            <p><strong>Email:</strong> <span>contact@example.com</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href="#" class="twitter" data-platform="twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="facebook" data-platform="facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="instagram" data-platform="instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="linkedin" data-platform="linkedin"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Product Management</a></li>
+            <li><a href="#">Marketing</a></li>
+            <li><a href="#">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Hic solutasetp</h4>
+          <ul>
+            <li><a href="#">Molestiae accusamus iure</a></li>
+            <li><a href="#">Excepturi dignissimos</a></li>
+            <li><a href="#">Suscipit distinctio</a></li>
+            <li><a href="#">Dilecta</a></li>
+            <li><a href="#">Sit quas consectetur</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Nobis illum</h4>
+          <ul>
+            <li><a href="#">Ipsam</a></li>
+            <li><a href="#">Laudantium dolorum</a></li>
+            <li><a href="#">Dinera</a></li>
+            <li><a href="#">Trodelas</a></li>
+            <li><a href="#">Flexo</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Vikalp Investment</strong> <span>All Rights
+          Reserved</span></p>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Performance Monitoring -->
+  <script>
+    // Performance monitoring
+    window.addEventListener('load', function () {
+      // Measure page load time
+      const loadTime = performance.timing.loadEventEnd - performance.timing.navigationStart;
+      console.log('Page load time:', loadTime + 'ms');
+
+      // Measure First Contentful Paint
+      if ('PerformanceObserver' in window) {
+        const observer = new PerformanceObserver((list) => {
+          for (const entry of list.getEntries()) {
+            if (entry.name === 'first-contentful-paint') {
+              console.log('First Contentful Paint:', entry.startTime + 'ms');
+            }
+          }
+        });
+        observer.observe({ entryTypes: ['paint'] });
+      }
+    });
+  </script>
+
+  <!-- Critical JavaScript - Inline for immediate functionality -->
+  <script>
+    // Critical logo fallback function
+    function showLogoFallback(img) {
+      img.style.display = 'none';
+      const fallbackText = img.nextElementSibling;
+      if (fallbackText) {
+        fallbackText.style.display = 'block';
+        fallbackText.classList.add('show-fallback');
+      }
+    }
+
+    // Critical mobile menu toggle
+    function toggleMobileMenu() {
+      document.querySelector('body').classList.toggle('mobile-nav-active');
+      const toggleBtn = document.querySelector('.mobile-nav-toggle');
+      if (toggleBtn) {
+        toggleBtn.classList.toggle('bi-list');
+        toggleBtn.classList.toggle('bi-x');
+      }
+    }
+
+    // Initialize critical functionality on DOM ready
+    document.addEventListener('DOMContentLoaded', function () {
+      // Logo fallback handling
+      const logoImages = document.querySelectorAll('.logo img');
+      logoImages.forEach(img => {
+        img.addEventListener('load', function () {
+          const fallbackText = this.nextElementSibling;
+          if (fallbackText) {
+            fallbackText.style.display = 'none';
+            fallbackText.classList.remove('show-fallback');
+          }
+        });
+      });
+
+      // Mobile menu toggle
+      const mobileToggle = document.querySelector('.mobile-nav-toggle');
+      if (mobileToggle) {
+        mobileToggle.addEventListener('click', toggleMobileMenu);
+      }
+    });
+  </script>
+
+  <!-- Preload Critical JavaScript -->
+  <link rel="preload" href="../model/assets/vendor/bootstrap/js/bootstrap.bundle.min.js" as="script">
+  <link rel="preload" href="../model/assets/js/main.js" as="script">
+
+  <!-- Load Non-Critical JavaScript Asynchronously -->
+  <script>
+    // Load vendor libraries asynchronously
+    function loadScript(src, callback) {
+      const script = document.createElement('script');
+      script.src = src;
+      script.async = true;
+      if (callback) script.onload = callback;
+      document.head.appendChild(script);
+    }
+
+    // Load scripts after DOM is ready
+    document.addEventListener('DOMContentLoaded', function () {
+      // Load Bootstrap first (required for other components)
+      loadScript('../model/assets/vendor/bootstrap/js/bootstrap.bundle.min.js', function () {
+        // Load other vendor scripts
+        loadScript('../model/assets/vendor/aos/aos.js');
+        loadScript('../model/assets/vendor/glightbox/js/glightbox.min.js');
+        loadScript('../model/assets/vendor/purecounter/purecounter_vanilla.js');
+        loadScript('../model/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js');
+        loadScript('../model/assets/vendor/isotope-layout/isotope.pkgd.min.js');
+        loadScript('../model/assets/vendor/swiper/swiper-bundle.min.js');
+
+        // Load main application
+        loadScript('../model/assets/js/main.js');
+        loadScript('../index.js', function () {
+          // Initialize AOS after all scripts are loaded
+          if (typeof AOS !== 'undefined') {
+            AOS.init({
+              duration: 800,
+              easing: 'ease-in-out',
+              once: true
+            });
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+
+</html>
